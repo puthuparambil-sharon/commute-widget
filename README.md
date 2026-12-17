@@ -31,3 +31,7 @@ At the top of `Commute.js`:
 
 Timetable data: [transport.opendata.ch](https://transport.opendata.ch).
 Unofficial; not affiliated with SBB or VBZ.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
