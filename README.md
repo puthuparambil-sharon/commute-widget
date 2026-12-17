@@ -1,5 +1,7 @@
 # Commute widget
 
+> **Moved:** this widget now lives in [widgets/commute](https://github.com/puthuparambil-sharon/widgets/tree/main/commute). This repository is archived.
+
 An iPhone widget for weekday mornings: when to leave home, when the tram leaves
 (with delays), and when you arrive. Runs in the free
 [Scriptable](https://scriptable.app) app.
